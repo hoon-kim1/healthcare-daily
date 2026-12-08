@@ -1,14 +1,14 @@
 {
- "id": "sample",
- "name": "팀 데일리",
- "cover_word": "TEAM",
- "description": "팀 맞춤 뉴스와 주요 지표를 평일 오전 8시에 정리합니다. (템플릿 샘플)",
- "frequency_label": "평일 오전 8시",
- "team": "하나캐피탈",
- "news_title": "주요 동향",
+ "id": "healthcare-daily",
+ "name": "헬스케어팀 Daily Newsletter",
+ "cover_word": "CARE",
+ "description": "의료 금융 시장·의료 업계·의료 정책·금리 동향과 업무 시사점을 평일 오전 8시 45분에 정리합니다.",
+ "frequency_label": "평일 오전 8시 45분",
+ "team": "하나캐피탈 헬스케어팀",
+ "news_title": "헬스케어금융 동향",
  "data_tab": false,
  "telegram": "",
- "send_at": "08:00",
- "web_url": "",
+ "send_at": "08:45",
+ "web_url": "https://hoon-kim1.github.io/healthcare-daily",
  "hub_url": ""
 }
